@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.example.quickhud.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "GameRendererAccessor",
+    "OverlayTextureAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
